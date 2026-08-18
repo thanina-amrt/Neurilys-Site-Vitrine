@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand palette */
+  --color-blue: #1b6fc9;      /* primary accent — CTAs, links, focus */
+  --color-mint: #6bf2c4;      /* secondary accent — AI / signal / glow */
+  --color-navy: #123a66;      /* deep brand navy — dark surfaces, headings */
+  --color-grey: #9aa5b1;      /* neutral — muted text, borders */
+
+  /* Derived neutrals */
+  --color-ink: #081524;       /* near-black navy — hero / dark sections */
+  --color-ink-soft: #0e2038;  /* dark surface, one step lighter than ink */
+  --color-paper: #f7f9fb;     /* light section background */
+  --color-white: #ffffff;
+
+  --font-display: var(--font-sora);
+  --font-body: var(--font-manrope);
+  --font-mono: var(--font-plex-mono);
+}
+
+@theme inline {
+  --color-blue: var(--color-blue);
+  --color-mint: var(--color-mint);
+  --color-navy: var(--color-navy);
+  --color-grey: var(--color-grey);
+  --color-ink: var(--color-ink);
+  --color-ink-soft: var(--color-ink-soft);
+  --color-paper: var(--color-paper);
+  --color-white: var(--color-white);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+html {
+  background: var(--color-paper);
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-mint);
+  color: var(--color-ink);
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 2px solid var(--color-mint);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.font-display {
+  font-family: var(--font-display), sans-serif;
+}
+
+.font-mono {
+  font-family: var(--font-mono), monospace;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
