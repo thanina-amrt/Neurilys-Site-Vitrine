@@ -34,13 +34,14 @@ export default function About() {
           >
             <p className="font-body leading-relaxed text-navy/80">
               Neurilys est née de l&apos;union d&apos;un couple dans la vie
-              comme dans le travail&nbsp;: l&apos;expertise clinique du
-              terrain d&apos;un côté, la capacité à la transformer en outils
-              utiles de l&apos;autre.
+              comme dans le travail&nbsp;: d&apos;un côté l&apos;expertise
+              clinique du terrain, de l&apos;autre la capacité à transformer
+              des besoins médicaux concrets en outils technologiques utiles.
             </p>
             <p className="mt-4 font-body leading-relaxed text-navy/80">
-              Fondée à Nice il y a plus de 18 mois, la startup se développe
-              aujourd&apos;hui à l&apos;international, notamment en Algérie.
+              Fondée à Nice il y a plus de 18 mois, Neurilys est aujourd&apos;hui
+              portée par une ambition de développement international,
+              notamment en Algérie.
             </p>
           </motion.div>
 
@@ -50,14 +51,16 @@ export default function About() {
             className="rounded-2xl border border-mint/25 bg-white p-8"
           >
             <p className="font-body leading-relaxed text-navy/80">
-              Au quotidien, nous avons vu des centaines de patients passer
-              d&apos;un médecin à un autre sans réponse claire, faute
-              d&apos;outils spécialisés accessibles en première ligne.
+              Nous avons vu des patients passer d&apos;un médecin à un autre
+              sans réponse claire, simplement parce que les outils
+              spécialisés restaient difficiles d&apos;accès en première
+              ligne.
             </p>
             <p className="mt-4 font-body leading-relaxed text-navy/80">
-              Neurilys répond à cette réalité&nbsp;: une médecine plus rapide
-              et plus accessible, où l&apos;IA soutient l&apos;expertise
-              médicale sans jamais remplacer l&apos;humain.
+              À travers Neurilys, nous voulons construire une médecine plus
+              rapide, plus accessible et plus efficiente, où l&apos;intelligence
+              artificielle vient soutenir l&apos;expertise médicale sans
+              jamais remplacer l&apos;humain.
             </p>
           </motion.div>
         </div>

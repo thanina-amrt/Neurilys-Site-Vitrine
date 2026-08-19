@@ -23,8 +23,9 @@ export default function AIPattern({
       fill="none"
     >
       <defs>
-        <radialGradient id="aiFade" cx="30%" cy="30%" r="75%">
+        <radialGradient id="aiFade" cx="30%" cy="30%" r="90%">
           <stop offset="0%" stopColor="white" stopOpacity="1" />
+          <stop offset="65%" stopColor="white" stopOpacity="0.9" />
           <stop offset="100%" stopColor="white" stopOpacity="0" />
         </radialGradient>
         <mask id="aiMask">
@@ -32,7 +33,7 @@ export default function AIPattern({
         </mask>
       </defs>
       <g mask="url(#aiMask)">
-        <g stroke={stroke} strokeOpacity={tone === "dark" ? 0.35 : 0.16} strokeWidth="1">
+        <g stroke={stroke} strokeOpacity={tone === "dark" ? 0.45 : 0.32} strokeWidth="1.25">
           <line x1="40" y1="60" x2="130" y2="110" />
           <line x1="130" y1="110" x2="110" y2="200" />
           <line x1="130" y1="110" x2="220" y2="80" />
@@ -40,7 +41,7 @@ export default function AIPattern({
           <line x1="110" y1="200" x2="60" y2="270" />
           <line x1="110" y1="200" x2="190" y2="240" />
         </g>
-        <g fill={dot} fillOpacity={tone === "dark" ? 0.45 : 0.22}>
+        <g fill={dot} fillOpacity={tone === "dark" ? 0.55 : 0.4}>
           <circle cx="40" cy="60" r="3" />
           <circle cx="130" cy="110" r="3.5" />
           <circle cx="220" cy="80" r="3" />

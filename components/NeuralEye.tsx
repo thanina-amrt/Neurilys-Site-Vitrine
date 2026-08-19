@@ -5,11 +5,12 @@ import { motion } from "framer-motion";
 /**
  * Signature visual for Neurilys.
  *
- * Ties directly to the product: video-nystagmoscopy tracks eye movement,
- * and AI reads that signal. So this isn't a decorative eye, it's an eye
- * being read: a scanning line sweeps across it like a tracking pass, a
- * thin dashed ring orbits it like a targeting reticle, and a small neural
- * graph lives inside the iris, echoing the logo mark.
+ * A stylised eye "being read" by an AI network stands in for the broader
+ * idea of AI-assisted medical diagnosis: a scanning line sweeps across it
+ * like a tracking pass, a thin dashed ring orbits it like a targeting
+ * reticle, and a small neural graph lives inside the iris, echoing the
+ * logo mark. It's illustrative of the concept rather than tied to one
+ * specific product line.
  *
  * Lash roots are sampled directly from the eyelid bezier curve, so they
  * start exactly on the lid edge and fan outward, never crossing into the
@@ -37,27 +38,20 @@ export default function NeuralEye({ className = "" }: { className?: string }) {
   ];
 
   // Roots sampled from the upper-lid bezier at t = 0.12 / 0.22 / 0.32 and
-  // their mirror on the other side (curve is symmetric about x = 350).
-  // Tips are pushed up and outward from each root, away from the eye
-  // interior, so lashes never dip back into the sclera.
-  const lashRoots = [
-    { x: 103, y: 156 },
-    { x: 160, y: 128 },
-    { x: 224, y: 109 },
-    { x: 476, y: 109 },
-    { x: 540, y: 128 },
-    { x: 597, y: 156 },
+  // their mirror on the other side (curve is symmetric about x = 350), so
+  // each lash starts exactly on the lid edge rather than floating above
+  // it. Each lash is a tapered, curved sliver (not a straight line) that
+  // curls up and outward, closer to a real lash than a flat needle, with
+  // a varied length per position for a natural fan instead of a uniform
+  // comb.
+  const lashes = [
+    { x: 103, y: 156, angle: -58, scale: 0.85 },
+    { x: 160, y: 128, angle: -38, scale: 1.15 },
+    { x: 224, y: 109, angle: -18, scale: 0.9 },
+    { x: 476, y: 109, angle: 18, scale: 0.9 },
+    { x: 540, y: 128, angle: 38, scale: 1.15 },
+    { x: 597, y: 156, angle: 58, scale: 0.85 },
   ];
-
-  const lashes = lashRoots.map((root) => {
-    const dx = (root.x - 350) * 0.26;
-    return {
-      x1: root.x,
-      y1: root.y,
-      x2: root.x - dx,
-      y2: root.y - 27,
-    };
-  });
 
   return (
     <div className={className}>
@@ -65,7 +59,7 @@ export default function NeuralEye({ className = "" }: { className?: string }) {
         viewBox="0 0 700 400"
         className="h-full w-full"
         role="img"
-        aria-label="Illustration d'un œil analysé par un réseau de neurones artificiels, symbolisant la vidéonystagmoscopie assistée par IA"
+        aria-label="Illustration symbolisant le diagnostic médical assisté par intelligence artificielle"
       >
         <defs>
           <clipPath id="eyeClip">
@@ -131,10 +125,15 @@ export default function NeuralEye({ className = "" }: { className?: string }) {
           strokeLinecap="round"
         />
 
-        {/* Lashes, rooted exactly on the lid curve, fanning outward */}
-        <g stroke="#123a66" strokeLinecap="round" opacity="0.45">
+        {/* Lashes: tapered curved slivers rooted exactly on the lid curve,
+            curling up and outward in a natural fan rather than flat pins */}
+        <g fill="#123a66" opacity="0.55">
           {lashes.map((l, i) => (
-            <line key={i} x1={l.x1} y1={l.y1} x2={l.x2} y2={l.y2} strokeWidth={i === 2 || i === 3 ? 3 : 2} />
+            <path
+              key={i}
+              d="M0,0 C -1.5,-9 3,-15 6.5,-27 C 5,-16 2.5,-7 1.8,0 Z"
+              transform={`translate(${l.x},${l.y}) rotate(${l.angle}) scale(${l.scale})`}
+            />
           ))}
         </g>
 

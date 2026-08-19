@@ -12,13 +12,13 @@ const fadeUp = {
 
 const PILLARS = [
   {
-    title: "Analyse du mouvement oculaire",
-    body: "Une vidéonystagmoscopie assistée par IA, pour lire les signaux du système vestibulaire avec précision.",
+    title: "Diagnostic assisté par IA",
+    body: "Des algorithmes entraînés sur des données cliniques pour lire des signaux complexes avec précision.",
     accent: "bg-blue",
   },
   {
     title: "Aide à l'orientation diagnostique",
-    body: "Pensé pour généralistes, urgentistes, neurologues et ORL, pour moins d'errance et d'examens évitables.",
+    body: "Pensé pour généralistes, urgentistes et spécialistes, pour moins d'errance et d'examens évitables.",
     accent: "bg-mint",
   },
   {
@@ -51,9 +51,9 @@ export default function Approach() {
           transition={{ ...fadeUp.transition, delay: 0.05 }}
           className="mt-5 max-w-2xl font-body leading-relaxed text-navy/60"
         >
-          Des dispositifs qui intègrent le diagnostic assisté par IA, pour
-          mieux analyser les vertiges dès les premières étapes de prise en
-          charge.
+          Des dispositifs médicaux qui intègrent le diagnostic assisté par
+          intelligence artificielle, pour améliorer l&apos;orientation
+          diagnostique dès les premières étapes de prise en charge.
         </motion.p>
 
         <div className="mt-16 grid grid-cols-1 gap-5 md:grid-cols-3">
@@ -61,7 +61,7 @@ export default function Approach() {
             <motion.div
               key={pillar.title}
               {...fadeUp}
-              whileHover={{ y: -6, borderColor: "rgba(27,111,201,0.35)" }}
+              whileHover={{ y: -6, borderColor: "rgba(27,111,201,0.35)", transition: { duration: 0.15, ease: "easeOut" } }}
               transition={{ ...fadeUp.transition, delay: 0.1 + i * 0.08 }}
               className="rounded-2xl border border-navy/10 bg-white p-8 shadow-transparent transition-shadow hover:shadow-[0_16px_36px_-20px_rgba(18,58,102,0.35)]"
             >

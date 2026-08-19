@@ -34,9 +34,7 @@ export default function Header() {
 
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 md:px-10">
         <a href="#top" className="flex items-center gap-2 font-display text-lg font-semibold tracking-tight text-navy">
-          <span className="grid h-7 w-7 place-items-center rounded-full bg-navy">
-            <span className="h-2 w-2 rounded-full bg-mint" />
-          </span>
+          <img src="/logo2.svg" alt="Neurilys" className="h-8 w-auto sm:h-9" />
           NEURILYS
         </a>
 

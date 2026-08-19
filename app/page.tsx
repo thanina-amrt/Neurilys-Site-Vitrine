@@ -6,10 +6,11 @@ import Approach from "@/components/Approach";
 import Vision from "@/components/Vision";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import IntroLoader from "@/components/IntroLoader";
 
 export default function Home() {
   return (
-    <>
+    <IntroLoader>
       <Header />
       <main>
         <Hero />
@@ -20,6 +21,6 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
-    </>
+    </IntroLoader>
   );
 }

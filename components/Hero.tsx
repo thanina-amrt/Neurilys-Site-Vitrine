@@ -58,7 +58,7 @@ export default function Hero() {
         style={{ background: "radial-gradient(closest-side, #1b6fc9, transparent)" }}
       />
 
-      <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-6 md:grid-cols-2 md:gap-16 md:px-10">
+      <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-6 md:grid-cols-2 md:gap-24 md:px-10">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
@@ -76,8 +76,9 @@ export default function Hero() {
           </h1>
 
           <p className="mt-6 max-w-md font-body text-lg leading-relaxed text-navy/70">
-            Neurilys donne aux professionnels de santé un outil d&apos;aide
-            au diagnostic des vertiges, rapide et pensé avec eux.
+            Neurilys conçoit des dispositifs médicaux intelligents, pensés
+            avec les professionnels de santé pour un diagnostic plus rapide,
+            plus fiable et plus accessible.
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-4">
@@ -101,11 +102,11 @@ export default function Hero() {
           animate={{ opacity: 1, scale: 1 }}
           whileHover={{ y: -10 }}
           transition={{ duration: 0.9, delay: 0.15, ease: "easeOut" }}
-          className="relative mx-auto w-full max-w-lg cursor-default"
+          className="relative mx-auto w-full max-w-lg cursor-default md:ml-6"
         >
           <NeuralEye className="w-full" />
           <p className="mt-2 text-center font-mono text-[11px] uppercase tracking-[0.15em] text-navy/35">
-            Analyse du mouvement oculaire, assistée par IA
+            Diagnostic médical assisté par intelligence artificielle
           </p>
         </motion.div>
       </div>
