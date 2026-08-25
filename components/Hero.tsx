@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import NeuralEye from "./NeuralEye";
+import LogoShowcase from "./LogoShowcase";
 
 export default function Hero() {
   return (
@@ -102,9 +102,9 @@ export default function Hero() {
           animate={{ opacity: 1, scale: 1 }}
           whileHover={{ y: -10 }}
           transition={{ duration: 0.9, delay: 0.15, ease: "easeOut" }}
-          className="relative mx-auto w-full max-w-lg cursor-default md:ml-6"
+          className="relative mx-auto w-full max-w-md cursor-default md:ml-6"
         >
-          <NeuralEye className="w-full" />
+          <LogoShowcase className="w-full" />
           <p className="mt-2 text-center font-mono text-[11px] uppercase tracking-[0.15em] text-navy/35">
             Diagnostic médical assisté par intelligence artificielle
           </p>
