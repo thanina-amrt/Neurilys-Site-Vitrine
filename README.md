@@ -88,17 +88,4 @@ Le projet est configuré en export statique (`next.config.js` →
 `output: "export"`), ce qui génère un dossier `out/` déployable
 n'importe où (Vercel, Netlify, un simple hébergement statique, etc.)
 
-## À personnaliser avant mise en ligne
 
-- **Formulaire de contact** (`components/Contact.tsx`) : c'est un
-  gabarit visuel, il n'envoie encore rien. Branchez-le sur un service
-  comme [Resend](https://resend.com), [Formspree](https://formspree.io)
-  ou votre propre API.
-- **Logo** : `public/logo.svg` contient votre logo actuel. Vous pouvez
-  y intégrer le motif neuronal dont on a discuté, en cohérence avec le
-  composant `NeuralEye.tsx`.
-- **Métadonnées SEO / Open Graph** : à compléter dans `app/layout.tsx`
-  (image de partage, favicon dédié, `metadataBase`, etc.).
-- **Nom de domaine + déploiement** : le plus simple est
-  [Vercel](https://vercel.com) (créé par les développeurs de Next.js,
-  gratuit pour un site vitrine, déploiement en un clic depuis GitHub).
